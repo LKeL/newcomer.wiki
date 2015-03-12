@@ -1,0 +1,25 @@
+Welcome to the newcomer wiki!
+
+学习任务：
+
+- [ ] 熟练掌握 [Git 和 Github 用法](https://github.com/LKeL/newcomer/blob/master/Basic/git-and-github.md)
+- [ ] 前端基础 - [DOM消息模型](https://github.com/LKeL/newcomer/blob/master/Web/dom-event-model.md)
+- [ ] 前端基础 - [元素状态](https://github.com/LKeL/newcomer/blob/master/Web/element-state.md)
+- [ ] 前端基础 - [页面动画](https://github.com/LKeL/newcomer/blob/master/Web/animation.md)
+- [ ] Polymer - [上手](https://github.com/LKeL/newcomer/blob/master/Polymer/getting-started.md)
+- [ ] Polymer - [生命周期](https://github.com/LKeL/newcomer/blob/master/Polymer/element-lifecycle.md)
+- [ ] Polymer - [数据绑定](https://github.com/LKeL/newcomer/blob/master/Polymer/data-binding.md)
+- [ ] Polymer - [定义样式](https://github.com/LKeL/newcomer/blob/master/Polymer/styling-elements.md)
+- [ ] Polymer - [扩展已有元素](https://github.com/LKeL/newcomer/blob/master/Polymer/extending-elements.md)
+- [ ] Polymer - [工具和其他](https://github.com/LKeL/newcomer/blob/master/Polymer/tools-and-others.md)
+- [ ] AtomShell - [上手](https://github.com/LKeL/newcomer/blob/master/AtomShell/getting-started.md)
+- [ ] AtomShell - [进程间通讯](https://github.com/LKeL/newcomer/blob/master/AtomShell/ipc.md)
+- [ ] Unity - [创建一个新项目](https://github.com/LKeL/newcomer/blob/master/Unity3D/create-new-project.md)
+- [ ] Unity - [了解并使用 MonoBehaviour](https://github.com/LKeL/newcomer/blob/master/Unity3D/using-mono-behaviour.md)
+- [ ] Unity - [书写一个小程序](https://github.com/LKeL/newcomer/blob/master/Unity3D/my-hello-world.md)
+- [ ] Unity - [了解 Unity3D 中的更新方法](https://github.com/LKeL/newcomer/blob/master/Unity3D/mainloop-and-update.md)
+- [ ] Unity - [制作一个简单的 GameObject Pool](https://github.com/LKeL/newcomer/blob/master/Unity3D/gameobject-pool.md)
+- [ ] Unity - [学习和使用 Scriptable Object](https://github.com/LKeL/newcomer/blob/master/Unity3D/scriptable-object.md)
+- [ ] Unity - [理解 Unity3D 的 Serialization 机制](https://github.com/LKeL/newcomer/blob/master/Unity3D/understand-serialization-in-unity3d.md)
+- [ ] Fireball - [上手](https://github.com/LKeL/newcomer/blob/master/Fireball/getting-started.md)
+- [ ] Fireball - [Fireball开发工作流程](https://github.com/fireball-x/dev/blob/master/CONTRIBUTING.md)
