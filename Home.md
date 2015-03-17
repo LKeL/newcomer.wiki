@@ -2,7 +2,7 @@ Welcome to the newcomer wiki!
 
 学习任务：
 
-- [X] 熟练掌握 [Git 和 Github 用法](https://github.com/LKeL/newcomer/blob/master/Basic/git-and-github.md)
+- [x] 熟练掌握 [Git 和 Github 用法](https://github.com/LKeL/newcomer/blob/master/Basic/git-and-github.md)
 - [x] 前端基础 - [DOM消息模型](https://github.com/LKeL/newcomer/blob/master/Web/dom-event-model.md)
 - [x] 前端基础 - [元素状态](https://github.com/LKeL/newcomer/blob/master/Web/element-state.md)
 - [x] 前端基础 - [页面动画](https://github.com/LKeL/newcomer/blob/master/Web/animation.md)
